@@ -1,7 +1,7 @@
 Welcome to the UniversityApplication wiki!
 
 Code Rule:
-• Follow the coding standards: [https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/)
+* Follow the coding standards: [https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/)
 
 Filenames should be all lowercase, with underscores if that improves readability. Similarly, directory names should be all lowercase, without underscores if at all avoidable. To put that another way...
 
